@@ -324,14 +324,14 @@ P|11-29T14:05Z|Sunderland|Tottenham|0-2
 P|11-29T14:05Z|Crystal Palace|Hull City|2-3
 P|11-29T16:30Z|Arsenal|Manchester City|2-2
 P|12-01T20:00Z|Coventry City|Ipswich Town|2-0
-P|12-02T19:30Z|Liverpool|Sunderland|
-P|12-02T19:30Z|Hull City|Nottingham|
-P|12-02T19:30Z|Chelsea|Crystal Palace|
-P|12-02T19:30Z|Manchester City|Leeds United|
-P|12-02T20:15Z|Aston Villa|Everton|
-P|12-02T20:15Z|Brentford|Arsenal|
-P|12-02T20:15Z|Newcastle|Manchester United|
-P|12-02T20:15Z|Bournemouth|Brighton|
+P|12-02T19:30Z|Liverpool|Sunderland|2-1
+P|12-02T19:30Z|Hull City|Nottingham|1-1
+P|12-02T19:30Z|Chelsea|Crystal Palace|2-1
+P|12-02T19:30Z|Manchester City|Leeds United|2-0
+P|12-02T20:15Z|Aston Villa|Everton|2-1
+P|12-02T20:15Z|Brentford|Arsenal|1-1
+P|12-02T20:15Z|Newcastle|Manchester United|2-1
+P|12-02T20:15Z|Bournemouth|Brighton|0-0
 P|12-03T20:00Z|Tottenham|Fulham|
 P|12-05T12:30Z|Chelsea|Liverpool|
 P|12-05T15:00Z|Manchester United|Coventry City|
@@ -571,8 +571,8 @@ E|11-29T15:15Z|Deportivo|Arouca|1-5
 E|11-29T17:30Z|Celta|Villarreal|1-2
 E|11-29T20:00Z|Real Sociedad|Sevilla|2-4
 E|11-30T20:00Z|Espanyol|Getafe|0-0
-E|12-02T18:00Z|Real Sociedad|Real Madrid|
-E|12-02T20:30Z|Arouca|Atlético de Madrid|
+E|12-02T18:00Z|Real Sociedad|Real Madrid|0-4
+E|12-02T20:30Z|Arouca|Atlético de Madrid|2-1
 E|12-04T20:00Z|Alavés|Espanyol|
 E|12-05T13:00Z|Santander|Deportivo|
 E|12-05T15:15Z|Rayo Vallecano|Levante|
@@ -2119,16 +2119,16 @@ R|11-29T21:30Z|Corinthians|Grêmio|3-1
 R|11-29T21:30Z|Internacional|Bragantino|1-0
 R|11-29T21:30Z|Mirassol|Paranaense|3-0
 R|11-29T22:30Z|Mineiro|Vasco da Gama|0-2
-R|12-03T00:30Z|Paranaense|São Paulo|
-R|12-03T00:30Z|Bahia|Mineiro|
-R|12-03T00:30Z|Bragantino|Fluminense|
-R|12-03T00:30Z|Cruzeiro|Internacional|
-R|12-03T00:30Z|Flamengo|Chapecoense|
-R|12-03T00:30Z|Grêmio|Mirassol|
-R|12-03T00:30Z|Palmeiras|Coritiba|
-R|12-03T00:30Z|Clube do Remo|Corinthians|
-R|12-03T00:30Z|Santos|Botafogo|
-R|12-03T00:30Z|Vasco da Gama|Vitória|
+R|12-03T00:30Z|Paranaense|São Paulo|1-1
+R|12-03T00:30Z|Bahia|Mineiro|2-1
+R|12-03T00:30Z|Bragantino|Fluminense|2-1
+R|12-03T00:30Z|Cruzeiro|Internacional|3-2
+R|12-03T00:30Z|Flamengo|Chapecoense|0-0
+R|12-03T00:30Z|Grêmio|Mirassol|1-0
+R|12-03T00:30Z|Palmeiras|Coritiba|1-1
+R|12-03T00:30Z|Clube do Remo|Corinthians|0-3
+R|12-03T00:30Z|Santos|Botafogo|4-0
+R|12-03T00:30Z|Vasco da Gama|Vitória|3-0
 J|09-11T18:45Z|Mechelen|Anderlecht|0-1
 J|09-20T12:30Z|Antwerp|Union SG|0-2
 J|09-20T14:00Z|Sint-Truidense|Westerlo|0-2
@@ -2179,7 +2179,9 @@ J|11-21T15:00Z|Charleroi|Sint-Truidense|
 J|11-22T12:30Z|Beveren|Gent|
 J|11-27T19:45Z|OH Leuven|Kortrijk|
 J|11-22T18:15Z|Lommel|Standard Liège|1-2
-J|11-28T15:00Z|Westerlo|La Louvière|`.split("\n").map(l=>{const[L,d,h,a,r]=l.split("|");return{L,d:(d.startsWith("01")?"2027-":"2026-")+d,h,a,r:r||null}});
+J|11-28T15:00Z|Westerlo|La Louvière|
+J|11-29T18:15Z|Union SG|Gent|3-1
+J|12-11T19:45Z|Genk|OH Leuven|`.split("\n").map(l=>{const[L,d,h,a,r]=l.split("|");return{L,d:(d.startsWith("01")?"2027-":"2026-")+d,h,a,r:r||null}});
 const LGC={"Premier League":"P","LaLiga":"E","La Liga":"E","Serie A":"S","Bundesliga":"B","Liga Portugal Betclic":"T","Primeira Liga":"T","Ligue 1":"F","Eredivisie":"V","UEFA Champions League":"C","UEFA Europa League":"U","Liga das Nações UEFA":"N","UEFA Conference League":"K","Jupiler Pro League":"J","Taça de Portugal":"Q","Eliteserien":"O","Campeonato Brasileiro Série A":"R","Brasileirão Série A":"R","Brasileirão":"R","Superliga":"D","Danish Superliga":"D","Superligaen":"D","Superliga Dinamarquesa":"D"};
 const AL={man:"manchester",nott:"nottingham",gladbach:"monchengladbach",hamburgo:"hamburger",colonia:"koln",estugarda:"stuttgart",marselha:"marseille",estrasburgo:"strasbourg"};
 const nz=x=>x.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/\./g,"").split(/\s+/).filter(Boolean).map(t=>AL[t]||t);
