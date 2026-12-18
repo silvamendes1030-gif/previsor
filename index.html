@@ -816,15 +816,15 @@ B|01-23T17:30Z|Hamburger SV|Dortmund|
 B|01-24T14:30Z|Frankfurt|Union Berlin|
 B|01-24T16:30Z|Leverkusen|Elversberg|
 B|01-24T18:30Z|Hoffenheim|1. FC Köln|
-B|01-29T19:30Z|Augsburg|Frankfurt|
-B|01-30T14:30Z|Elversberg|Borussia Mönchengladbach|
-B|01-30T14:30Z|Mainz|Hamburger SV|
-B|01-30T14:30Z|RB Leipzig|Bremen|
-B|01-30T14:30Z|Freiburg|SC Paderborn|
-B|01-30T17:30Z|Bayern|Schalke|
-B|01-31T14:30Z|Union Berlin|Leverkusen|
-B|01-31T16:30Z|Dortmund|Hoffenheim|
-B|01-31T18:30Z|1. FC Köln|Stuttgart|
+B|01-30T00:00Z|Elversberg|Borussia Mönchengladbach|
+B|01-30T00:00Z|Augsburg|Frankfurt|
+B|01-30T00:00Z|Mainz|Hamburger SV|
+B|01-30T00:00Z|RB Leipzig|Bremen|
+B|01-30T00:00Z|1. FC Köln|Stuttgart|
+B|01-30T00:00Z|Union Berlin|Leverkusen|
+B|01-30T00:00Z|Freiburg|SC Paderborn|
+B|01-30T00:00Z|Dortmund|Hoffenheim|
+B|01-30T00:00Z|Bayern|Schalke|
 T|08-07T19:15Z|Estoril Praia|Famalicão|1-1
 T|08-08T14:30Z|Marítimo|Casa Pia|1-0
 T|08-08T17:00Z|Vitória SC|Arouca|0-1
@@ -1156,7 +1156,7 @@ S|12-13T19:45Z|Napoli|Milan|1-1
 S|12-14T17:30Z|Atalanta|Genoa|3-0
 S|12-14T19:45Z|Juventus|Monza|1-2
 S|12-18T17:30Z|Frosinone|Lazio|2-6
-S|12-18T19:45Z|Lecce|Inter|
+S|12-18T19:45Z|Lecce|Inter|1-5
 S|12-19T14:00Z|Sassuolo|Parma|
 S|12-19T17:00Z|Milan|Como|
 S|12-19T19:45Z|Roma|Juventus|
@@ -1518,7 +1518,6 @@ V|12-05T15:30Z|Willem II|Feyenoord|1-0
 V|12-05T17:45Z|Sparta|NEC|0-3
 V|12-05T19:00Z|AZ|PSV|1-2
 V|12-05T20:00Z|Sittard|Zwolle|0-0
-V|12-06T00:00Z|Den Haag|Excelsior|
 V|12-06T11:15Z|Heerenveen|Cambuur|2-1
 V|12-06T13:30Z|Ajax|Utrecht|4-0
 V|12-06T13:30Z|Go Ahead|Twente|3-2
@@ -1530,7 +1529,7 @@ V|12-13T13:30Z|Groningen|Feyenoord|6-5
 V|12-13T13:30Z|Willem II|Den Haag|0-0
 V|12-13T15:45Z|AZ|NEC|0-1
 V|12-13T19:00Z|Ajax|Cambuur|2-1
-V|12-18T19:00Z|Telstar|Willem II|
+V|12-18T19:00Z|Telstar|Willem II|2-0
 V|12-19T15:30Z|Excelsior|AZ|
 V|12-19T17:45Z|Sittard|Sparta|
 V|12-19T20:00Z|Utrecht|Heerenveen|
@@ -1548,9 +1547,9 @@ V|01-10T11:15Z|NEC|Cambuur|
 V|01-10T13:30Z|Feyenoord|PSV|
 V|01-10T13:30Z|Den Haag|Telstar|
 V|01-10T15:45Z|Groningen|Go Ahead|
-V|01-15T19:00Z|Heerenveen|Sparta|
 V|01-16T15:30Z|Telstar|NEC|
 V|01-16T17:45Z|Excelsior|Feyenoord|
+V|01-16T19:00Z|Heerenveen|Sparta|
 V|01-16T19:00Z|Den Haag|Zwolle|
 V|01-16T20:00Z|Sittard|PSV|
 V|01-17T11:15Z|Utrecht|Twente|
@@ -2194,7 +2193,8 @@ J|11-22T18:15Z|Lommel|Standard Liège|1-2
 J|11-28T15:00Z|Westerlo|La Louvière|
 J|11-29T18:15Z|Union SG|Gent|3-1
 J|12-11T19:45Z|Genk|OH Leuven|
-J|12-18T19:45Z|Antwerp|OH Leuven|`.split("\n").map(l=>{const[L,d,h,a,r]=l.split("|");return{L,d:(d.startsWith("01")?"2027-":"2026-")+d,h,a,r:r||null}});
+J|12-18T19:45Z|Antwerp|OH Leuven|1-0
+J|12-19T15:00Z|Beveren|Mechelen|`.split("\n").map(l=>{const[L,d,h,a,r]=l.split("|");return{L,d:(d.startsWith("01")?"2027-":"2026-")+d,h,a,r:r||null}});
 const LGC={"Premier League":"P","LaLiga":"E","La Liga":"E","Serie A":"S","Bundesliga":"B","Liga Portugal Betclic":"T","Primeira Liga":"T","Ligue 1":"F","Eredivisie":"V","UEFA Champions League":"C","UEFA Europa League":"U","Liga das Nações UEFA":"N","UEFA Conference League":"K","Jupiler Pro League":"J","Taça de Portugal":"Q","Eliteserien":"O","Campeonato Brasileiro Série A":"R","Brasileirão Série A":"R","Brasileirão":"R","Superliga":"D","Danish Superliga":"D","Superligaen":"D","Superliga Dinamarquesa":"D"};
 const AL={man:"manchester",nott:"nottingham",gladbach:"monchengladbach",hamburgo:"hamburger",colonia:"koln",estugarda:"stuttgart",marselha:"marseille",estrasburgo:"strasbourg"};
 const nz=x=>x.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/\./g,"").split(/\s+/).filter(Boolean).map(t=>AL[t]||t);
