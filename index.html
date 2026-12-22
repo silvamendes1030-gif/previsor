@@ -362,7 +362,7 @@ P|12-20T14:00Z|Brighton|Ipswich Town|4-0
 P|12-20T14:00Z|Nottingham|Everton|2-1
 P|12-20T14:00Z|Sunderland|Crystal Palace|2-2
 P|12-20T16:30Z|Arsenal|Manchester United|3-2
-P|12-21T20:00Z|Chelsea|Aston Villa|
+P|12-21T20:00Z|Chelsea|Aston Villa|0-2
 P|12-26T12:30Z|Aston Villa|Leeds United|
 P|12-26T15:00Z|Everton|Sunderland|
 P|12-26T15:00Z|Fulham|Brighton|
@@ -603,7 +603,7 @@ E|12-20T15:15Z|Celta|Atlético de Madrid|0-2
 E|12-20T17:30Z|Getafe|Levante|1-0
 E|12-20T17:30Z|Alavés|Elche|2-0
 E|12-20T20:00Z|Deportivo|Real Madrid|0-3
-E|12-21T20:00Z|Athletic|Real Betis|
+E|12-21T20:00Z|Athletic|Real Betis|2-1
 E|01-02T13:00Z|Rayo Vallecano|Atlético de Madrid|
 E|01-02T15:15Z|Levante|Valencia|
 E|01-02T17:30Z|Real Sociedad|Osasuna|
@@ -955,8 +955,8 @@ T|12-19T20:30Z|Arouca|Casa Pia|1-1
 T|12-20T15:30Z|Nacional|Moreirense|1-1
 T|12-20T18:00Z|Amadora|Marítimo|1-1
 T|12-20T20:30Z|Santa Clara|Vitória SC|1-1
-T|12-21T18:45Z|Rio Ave|Benfica|
-T|12-21T20:45Z|Famalicão|Porto|
+T|12-21T18:45Z|Rio Ave|Benfica|2-5
+T|12-21T20:45Z|Famalicão|Porto|3-4
 T|12-22T18:45Z|Braga|Académico de Viseu|
 T|12-22T20:45Z|Sporting CP|Estoril Praia|
 T|12-27T15:30Z|Santa Clara|Amadora|
@@ -2194,7 +2194,8 @@ J|11-28T15:00Z|Westerlo|La Louvière|
 J|11-29T18:15Z|Union SG|Gent|3-1
 J|12-11T19:45Z|Genk|OH Leuven|
 J|12-18T19:45Z|Antwerp|OH Leuven|1-0
-J|12-19T15:00Z|Beveren|Mechelen|`.split("\n").map(l=>{const[L,d,h,a,r]=l.split("|");return{L,d:(d.startsWith("01")?"2027-":"2026-")+d,h,a,r:r||null}});
+J|12-19T15:00Z|Beveren|Mechelen|
+J|12-26T12:30Z|Club Brugge|Charleroi|`.split("\n").map(l=>{const[L,d,h,a,r]=l.split("|");return{L,d:(d.startsWith("01")?"2027-":"2026-")+d,h,a,r:r||null}});
 const LGC={"Premier League":"P","LaLiga":"E","La Liga":"E","Serie A":"S","Bundesliga":"B","Liga Portugal Betclic":"T","Primeira Liga":"T","Ligue 1":"F","Eredivisie":"V","UEFA Champions League":"C","UEFA Europa League":"U","Liga das Nações UEFA":"N","UEFA Conference League":"K","Jupiler Pro League":"J","Taça de Portugal":"Q","Eliteserien":"O","Campeonato Brasileiro Série A":"R","Brasileirão Série A":"R","Brasileirão":"R","Superliga":"D","Danish Superliga":"D","Superligaen":"D","Superliga Dinamarquesa":"D"};
 const AL={man:"manchester",nott:"nottingham",gladbach:"monchengladbach",hamburgo:"hamburger",colonia:"koln",estugarda:"stuttgart",marselha:"marseille",estrasburgo:"strasbourg"};
 const nz=x=>x.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/\./g,"").split(/\s+/).filter(Boolean).map(t=>AL[t]||t);
