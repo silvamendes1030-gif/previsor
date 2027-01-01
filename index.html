@@ -987,15 +987,15 @@ T|01-17T18:00Z|Académico de Viseu|Benfica|
 T|01-17T20:30Z|Rio Ave|Gil Vicente|
 T|01-18T18:45Z|Famalicão|Estoril Praia|
 T|01-18T20:45Z|Arouca|Vitória SC|
-T|01-24T00:00Z|Amadora|Alverca|
-T|01-24T00:00Z|Moreirense|Arouca|
-T|01-24T00:00Z|Estoril Praia|Nacional|
-T|01-24T00:00Z|Porto|Rio Ave|
-T|01-24T00:00Z|Benfica|Casa Pia|
-T|01-24T00:00Z|Santa Clara|Académico de Viseu|
-T|01-24T00:00Z|Marítimo|Famalicão|
-T|01-24T00:00Z|Gil Vicente|Braga|
-T|01-24T00:00Z|Vitória SC|Sporting CP|
+T|01-23T15:30Z|Santa Clara|Académico de Viseu|
+T|01-23T18:00Z|Gil Vicente|Braga|
+T|01-23T20:30Z|Porto|Rio Ave|
+T|01-24T15:30Z|Moreirense|Arouca|
+T|01-24T15:30Z|Estoril Praia|Nacional|
+T|01-24T15:30Z|Marítimo|Famalicão|
+T|01-24T18:00Z|Vitória SC|Sporting CP|
+T|01-24T20:30Z|Amadora|Alverca|
+T|01-25T20:15Z|Benfica|Casa Pia|
 T|01-31T00:00Z|Casa Pia|Gil Vicente|
 T|01-31T00:00Z|Nacional|Vitória SC|
 T|01-31T00:00Z|Benfica|Moreirense|
@@ -2194,7 +2194,8 @@ J|12-18T19:45Z|Antwerp|OH Leuven|1-0
 J|12-19T15:00Z|Beveren|Mechelen|
 J|12-26T12:30Z|Club Brugge|Charleroi|
 J|12-20T18:15Z|Westerlo|Gent|3-2
-J|01-15T19:45Z|Beveren|Club Brugge|`.split("\n").map(l=>{const[L,d,h,a,r]=l.split("|");return{L,d:(d.startsWith("01")?"2027-":"2026-")+d,h,a,r:r||null}});
+J|01-15T19:45Z|Beveren|Club Brugge|
+J|12-27T18:15Z|Mechelen|Zulte Waregem|2-1`.split("\n").map(l=>{const[L,d,h,a,r]=l.split("|");return{L,d:(d.startsWith("01")?"2027-":"2026-")+d,h,a,r:r||null}});
 const LGC={"Premier League":"P","LaLiga":"E","La Liga":"E","Serie A":"S","Bundesliga":"B","Liga Portugal Betclic":"T","Primeira Liga":"T","Ligue 1":"F","Eredivisie":"V","UEFA Champions League":"C","UEFA Europa League":"U","Liga das Nações UEFA":"N","UEFA Conference League":"K","Jupiler Pro League":"J","Taça de Portugal":"Q","Eliteserien":"O","Campeonato Brasileiro Série A":"R","Brasileirão Série A":"R","Brasileirão":"R","Superliga":"D","Danish Superliga":"D","Superligaen":"D","Superliga Dinamarquesa":"D"};
 const AL={man:"manchester",nott:"nottingham",gladbach:"monchengladbach",hamburgo:"hamburger",colonia:"koln",estugarda:"stuttgart",marselha:"marseille",estrasburgo:"strasbourg"};
 const nz=x=>x.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/\./g,"").split(/\s+/).filter(Boolean).map(t=>AL[t]||t);
